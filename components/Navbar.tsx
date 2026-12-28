@@ -6,6 +6,7 @@ import { WhatsappIcon } from "./icons";
 const NAV_LINKS = [
   { href: "#inicio", label: "Inicio" },
   { href: "#servicios", label: "Servicios" },
+  { href: "#proyectos", label: "Proyectos" },
   { href: "#nosotros", label: "Nosotros" },
   { href: "#blog", label: "Blog" },
   { href: "#contacto", label: "Contacto" },
